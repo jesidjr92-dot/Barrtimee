@@ -235,11 +235,11 @@ export function CollectionSection({
               </h3>
             </div>
             <p className="max-w-md text-[14px] font-light leading-[1.6] text-[#94a3b8]">
-              Desliza para ver las versiones disponibles de cada modelo femenino. Próximamente con fotografías oficiales.
+              Desliza las imágenes de cada modelo Baltick femenino para explorar sus tonos disponibles y añadir tu favorito a la bolsa.
             </p>
           </div>
 
-          <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {womenTimepieces.map((watch) => renderWatchCard(watch))}
           </div>
         </div>
