@@ -7,7 +7,7 @@ export const TIMEPIECES: Timepiece[] = [
     collection: 'Línea Clásica',
     name: 'Casio Clásico Acero',
     category: 'Clásico Diario',
-    priceCop: 84900,
+    priceCop: 69900,
     variants: [
       {
         id: 'plata',
@@ -59,7 +59,7 @@ export const TIMEPIECES: Timepiece[] = [
     collection: 'Línea Elegante',
     name: 'Q&Q Clásico Cuadrado',
     category: 'Elegante',
-    priceCop: 79900,
+    priceCop: 89900,
     variants: [
       {
         id: 'plata',
@@ -111,7 +111,7 @@ export const TIMEPIECES: Timepiece[] = [
     collection: 'Línea Urbana',
     name: 'Q&Q Visor Deportivo',
     category: 'Deportivo',
-    priceCop: 84900,
+    priceCop: 94900,
     variants: [
       {
         id: 'plata',
@@ -274,7 +274,7 @@ export const TIMEPIECES: Timepiece[] = [
     collection: 'Submarino',
     name: 'Invicta Pro Diver',
     category: 'Deportivo',
-    priceCop: 89900,
+    priceCop: 94900,
     variants: [
       {
         id: 'platanegro',
@@ -326,7 +326,7 @@ export const TIMEPIECES: Timepiece[] = [
     collection: 'Edición Dragón',
     name: 'Richard Mille Dragón',
     category: 'Edición Especial',
-    priceCop: 99900,
+    priceCop: 89900,
     variants: [
       {
         id: 'negro',
@@ -423,7 +423,7 @@ export const TIMEPIECES: Timepiece[] = [
     collection: 'Colección Dorada',
     name: 'Rolex Oyster Dorado',
     category: 'Clásico de Lujo',
-    priceCop: 99900,
+    priceCop: 89900,
     variants: [
       {
         id: 'oro',
