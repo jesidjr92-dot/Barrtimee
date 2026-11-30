@@ -479,7 +479,7 @@ export const WOMEN_TIMEPIECES: Timepiece[] = [
         colorName: 'Plata Rosa',
         productName: 'Reloj de Mujer Clásico Plata',
         swatchHex: '#d4d4d8',
-        src: '/assets/images/baltickrosa.jpeg',
+        image: '/src/assets/images/baltickrosa.jpeg',
       },
       {
         id: 'Negro',
