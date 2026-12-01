@@ -635,7 +635,7 @@ export const WOMEN_TIMEPIECES: Timepiece[] = [
         colorName: 'Acero Plata',
         productName: 'Casio Plata',
         swatchHex: '#d4d4d8',
-        src: '/assets/aistudio/',
+        src: '/assets/aistudio/Casio1.jpeg',
       },
       {
         id: 'bicolor-plata',
