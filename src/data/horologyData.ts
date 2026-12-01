@@ -642,21 +642,11 @@ export const WOMEN_TIMEPIECES: Timepiece[] = [
         colorName: 'Bicolor Plata Esfera Clara',
         productName: 'Baltick Bisel Cristales Bicolor',
         swatchHex: '#cbd5e1',
-        src: '/assets/aistudio/',
+        src: '/assets/aistudio/'Casio2.jpeg,
       },
       {
-        id: 'bicolor-gris',
-        colorName: 'Bicolor Gris Dorado',
-        productName: 'Baltick Bisel Cristales Gris',
-        swatchHex: '#9ca3af',
-        src: '/assets/aistudio/',
-      },
-      {
-        id: 'dorado',
-        colorName: 'Dorado Completo',
-        productName: 'Baltick Bisel Cristales Dorado',
-        swatchHex: '#eab308',
-        src: '/assets/aistudio/',
+       
+
       },
     ],
     aspectRatio: '3:4',
