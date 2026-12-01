@@ -472,7 +472,7 @@ export const WOMEN_TIMEPIECES: Timepiece[] = [
     collection: 'Colección Mujer',
     name: 'Baltick Clásico Números',
     category: 'Dama Clásico',
-    priceCop: 84900,
+    priceCop: 89900,
     variants: [
       {
         id: 'plata-blanca',
@@ -623,6 +623,7 @@ export const WOMEN_TIMEPIECES: Timepiece[] = [
     },
   },
 ];
+
 
 export interface SocialLinksConfig {
   instagramHandle: string;
