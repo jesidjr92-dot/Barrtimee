@@ -623,50 +623,9 @@ export const WOMEN_TIMEPIECES: Timepiece[] = [
     },
   },
   {
+  
    id: 'bt-mujer-04',
     reference: 'REF. BT-DM04',
-    collection: 'Colección Mujer',
-    name: 'Casio',
-    category: 'Dama Joya',
-    priceCop: 89900,
-    variants: [
-      {
-        id: 'plata',
-        colorName: 'Acero Plata',
-        productName: 'Casio Plata',
-        swatchHex: '#d4d4d8',
-        src: '/assets/aistudio/Casio1.jpeg',
-      },
-      {
-        id: 'bicolor-plata',
-        colorName: 'Bicolor Plata Esfera Clara',
-        productName: 'Baltick Bisel Cristales Bicolor',
-        swatchHex: '#cbd5e1',
-        src: '/assets/aistudio/Casio2.jpeg',
-      },
-      {
-       
-
-      },
-    ],
-    aspectRatio: '3:4',
-    availability: 'Disponible',
-    editionNote: 'Bisel redondo con cristales y brazalete integrado',
-    description:
-      'Diseño femenino refinado con bisel redondo de cristales engastados, esfera satinada con números arábigos y brazalete integrado.',
-    specs: {
-      diameter: '30.0 mm',
-      thickness: '7.9 mm',
-      movement: 'Cuarzo de precisión',
-      strapMaterial: 'Brazalete integrado pulido',
-      caseMaterial: 'Acero con bisel de cristales',
-      crystal: 'Mineral claro',
-      waterResistance: '30 m / Salpicaduras',
-    },
-  },
-  {
-   id: 'bt-mujer-05',
-    reference: 'REF. BT-DM05',
     collection: 'Colección Mujer',
     name: 'Casio',
     category: 'Dama Joya',
